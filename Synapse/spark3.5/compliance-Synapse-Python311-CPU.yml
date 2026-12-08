@@ -591,7 +591,7 @@ dependencies:
       - mypy==1.4.1
       - ndg-httpsclient==0.5.1
       - notebook==7.5.6
-      - notebookutils==1.1.12.35.20251214.2
+      - notebookutils==1.1.12.35.20261030.2
       - onnx==1.21.0
       - opentelemetry-api==1.44.0
       - opentelemetry-instrumentation==0.65b0
