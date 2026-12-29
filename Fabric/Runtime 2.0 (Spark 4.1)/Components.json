@@ -1,22 +1,22 @@
 {
-  "VhdRelease": "Spark4.1-default-2026-10-19.1-rc.1",
+  "VhdRelease": "Spark4.1-default-2026-11-16.2-rc.1",
   "sparkVersion": "spark4.1",
   "operatingSystem": "Azure Linux 3.0",
   "java": "21.0.13.0.2",
   "scala": "2.13.17",
   "python": "3.13/1.0.0",
-  "deltaLake": "4.2.0.20260929.1",
+  "deltaLake": "4.2.0.20261112.5.1",
   "product": "Fabric Runtime 2.0 (Spark 4.1)",
   "apacheSparkVersion": "4.1.1",
   "components": {
     "Spark": [
       {
         "Name": "AutoscaleProbe",
-        "Current": "3.9.12"
+        "Current": "3.9.13"
       },
       {
         "Name": "Conda",
-        "Current": "11.0.1"
+        "Current": "11.2.0"
       },
       {
         "Name": "CSparkMetricUpdate",
@@ -24,7 +24,7 @@
       },
       {
         "Name": "Delta",
-        "Current": "4.2.0.20260929.1"
+        "Current": "4.2.0.20261112.5.1"
       },
       {
         "Name": "Esri",
@@ -40,7 +40,7 @@
       },
       {
         "Name": "FlightingProxy",
-        "Current": "0.1.2"
+        "Current": "0.1.5"
       },
       {
         "Name": "FLTDeequ",
@@ -48,7 +48,7 @@
       },
       {
         "Name": "FLTSparkExtensions",
-        "Current": "1.11.1"
+        "Current": "1.18.1"
       },
       {
         "Name": "FLTSparkUtils",
@@ -64,7 +64,7 @@
       },
       {
         "Name": "GlutenUI",
-        "Current": "1.6.0-20261012.2"
+        "Current": "1.6.0-20261111.1"
       },
       {
         "Name": "GPUDriver",
@@ -80,7 +80,7 @@
       },
       {
         "Name": "Impulse",
-        "Current": "1.5.239308352"
+        "Current": "1.5.246747715"
       },
       {
         "Name": "KustoConnector",
@@ -88,7 +88,7 @@
       },
       {
         "Name": "LibraryManager",
-        "Current": "1.0.23"
+        "Current": "1.0.24"
       },
       {
         "Name": "LibraryMetadataCooker",
@@ -104,7 +104,7 @@
       },
       {
         "Name": "NotebookUtils",
-        "Current": "1.1.21"
+        "Current": "1.1.22"
       },
       {
         "Name": "OneLakeClientStarter",
@@ -112,7 +112,7 @@
       },
       {
         "Name": "OnelakeSparkCatalog",
-        "Current": "0.5.0"
+        "Current": "0.5.2"
       },
       {
         "Name": "Python",
@@ -128,7 +128,7 @@
       },
       {
         "Name": "SparkDiagnosticsLibrary",
-        "Current": "1.2.8"
+        "Current": "1.2.9"
       },
       {
         "Name": "SparkJobInsight",
@@ -144,7 +144,7 @@
       },
       {
         "Name": "SparkNativeParquetWriter",
-        "Current": "4.1.0-20260915.1"
+        "Current": "4.1.0-20261002.3"
       },
       {
         "Name": "SparkRPCHistoryServer",
@@ -156,11 +156,11 @@
       },
       {
         "Name": "SQLServerODBCDriver",
-        "Current": "18.1.0"
+        "Current": "18.1.1"
       },
       {
         "Name": "SStreamOnSparkJar",
-        "Current": "3.1.2"
+        "Current": "3.1.3"
       },
       {
         "Name": "TokenLibrary",
@@ -168,11 +168,11 @@
       },
       {
         "Name": "TokenLibraryProxy",
-        "Current": "1.0.0"
+        "Current": "1.0.1"
       },
       {
         "Name": "TridentCore",
-        "Current": "1.4.7"
+        "Current": "1.4.8"
       },
       {
         "Name": "TridentTokenLibrary",
@@ -188,11 +188,11 @@
       },
       {
         "Name": "Wildfire",
-        "Current": "1.10.68"
+        "Current": "1.10.70.2"
       },
       {
         "Name": "WorkspaceMonitoring",
-        "Current": "1.0.0"
+        "Current": "1.0.1"
       }
     ],
     "javaAndScala": [
@@ -542,11 +542,11 @@
       },
       {
         "Name": "flt-spark-sql-extensions",
-        "Current": "1.11.1"
+        "Current": "1.18.1"
       },
       {
         "Name": "fmlv-utils",
-        "Current": "1.11.1"
+        "Current": "1.18.1"
       },
       {
         "Name": "gcs-connector-hadoop3",
@@ -566,39 +566,39 @@
       },
       {
         "Name": "hadoop-aliyun",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-annotations",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-aws",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-azure",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-azure-datalake",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-client-api",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-client-runtime",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-cloud-storage",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-huaweicloud",
-        "Current": "3.4.2.5.5.20261008.1"
+        "Current": "3.4.2.5.5.20261126.248993252"
       },
       {
         "Name": "hadoop-shaded-guava",
@@ -670,7 +670,7 @@
       },
       {
         "Name": "iceberg-onelake-auth_spark",
-        "Current": "2.13-0.5.0"
+        "Current": "2.13-0.5.2"
       },
       {
         "Name": "iceberg-spark-runtime",
@@ -1306,7 +1306,7 @@
       },
       {
         "Name": "parquet-hadoop-ms",
-        "Current": "4.1.1.5.5.20261008.1"
+        "Current": "4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "parquet-jackson",
@@ -1410,143 +1410,143 @@
       },
       {
         "Name": "spark-arsenal",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-avro",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-catalyst",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-common-utils",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-common-utils-java",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-connect",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-core",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-enhancement",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-graphx",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-hadoop-cloud",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-hive",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-kvstore",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-launcher",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-microsoft-tools",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-mllib",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-mllib-local",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-network-common",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-network-shuffle",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-onesecurity-client",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-onesecurity-common",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-onesecurity-server",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-pipelines",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-repl",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-sketch",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-sql",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-sql-api",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-sql-kafka",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-streaming",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-streaming-kafka",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-streaming-kafka",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-tags",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-token-provider-kafka",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-unsafe",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-variant",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spark-yarn",
-        "Current": "2.13-4.1.1.5.5.20261008.1"
+        "Current": "2.13-4.1.1.5.5.20261126.248993252"
       },
       {
         "Name": "spire",
@@ -1590,7 +1590,7 @@
       },
       {
         "Name": "trident-core",
-        "Current": "1.4.7"
+        "Current": "1.4.8"
       },
       {
         "Name": "tridenttokenlibrary-assembly",
@@ -1630,7 +1630,7 @@
       },
       {
         "Name": "wsm-config-generator",
-        "Current": "1.0.0"
+        "Current": "1.0.1"
       },
       {
         "Name": "xbean-asm9-shaded",
@@ -1646,11 +1646,11 @@
       },
       {
         "Name": "zookeeper",
-        "Current": "3.8.4.5.5.20261008.1"
+        "Current": "3.8.4.5.5.20261126.248993252"
       },
       {
         "Name": "zookeeper-jute",
-        "Current": "3.8.4.5.5.20261008.1"
+        "Current": "3.8.4.5.5.20261126.248993252"
       },
       {
         "Name": "zstd-jni",
@@ -3076,11 +3076,11 @@
       },
       {
         "Name": "fabric-analytics-notebook-plugin",
-        "Current": "0.0.3.post8"
+        "Current": "0.0.3.post10"
       },
       {
         "Name": "fabric-analytics-sdk",
-        "Current": "0.0.3.post8"
+        "Current": "0.0.3.post12"
       },
       {
         "Name": "fastjsonschema",
@@ -3092,7 +3092,7 @@
       },
       {
         "Name": "flt-python",
-        "Current": "1.11.1"
+        "Current": "1.18.1"
       },
       {
         "Name": "fluent-logger",
@@ -3124,7 +3124,7 @@
       },
       {
         "Name": "impulse-python-handler",
-        "Current": "1.5.239308352"
+        "Current": "1.5.246747715"
       },
       {
         "Name": "joblib",
@@ -3284,11 +3284,11 @@
       },
       {
         "Name": "synapseml-mlflow",
-        "Current": "2.0.4"
+        "Current": "2.0.5"
       },
       {
         "Name": "synapseml-utils",
-        "Current": "1.1.14"
+        "Current": "1.1.17"
       },
       {
         "Name": "tenacity",
