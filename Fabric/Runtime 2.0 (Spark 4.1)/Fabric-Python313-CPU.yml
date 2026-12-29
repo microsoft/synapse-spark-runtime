@@ -356,11 +356,11 @@ dependencies:
       - cmdstanpy==1.3.0
       - colorlog==6.10.1
       - convertdate==2.4.1
-      - fabric-analytics-notebook-plugin==0.0.3.post8
-      - fabric-analytics-sdk==0.0.3.post8
+      - fabric-analytics-notebook-plugin==0.0.3.post10
+      - fabric-analytics-sdk==0.0.3.post12
       - fastjsonschema==2.21.2
       - flaml==2.7.0.post1
-      - flt-python==1.11.1
+      - flt-python==1.18.1
       - fluent-logger==0.10.0
       - fsspec==2026.6.0
       - geoanalytics-fabric==2.0.0
@@ -368,7 +368,7 @@ dependencies:
       - hcrystalball==0.1.10
       - holidays==0.100
       - importlib-resources==7.1.0
-      - impulse-python-handler==1.5.239308352
+      - impulse-python-handler==1.5.246747715
       - joblib==1.4.2
       - joblibspark==0.6.0
       - jsonschema==4.26.0
@@ -408,7 +408,7 @@ dependencies:
       - stanio==0.5.1
       - synapseml==1.1.3+spark4.1
       - synapseml-internal==1.1.3.0+spark4.1
-      - synapseml-mlflow==2.0.4
-      - synapseml-utils==1.1.14
+      - synapseml-mlflow==2.0.5
+      - synapseml-utils==1.1.17
       - tenacity==9.1.4
       - workalendar==17.0.0
