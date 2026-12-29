@@ -589,7 +589,7 @@ dependencies:
       - fabric-connection==0.2.0
       - filelock==3.11.0
       - flaml==2.7.0.post1
-      - flt-python==1.10.2
+      - flt-python==1.10.5
       - fluent-logger==0.10.0
       - fsspec==2024.6.1
       - geoanalytics-fabric==1.0.1
