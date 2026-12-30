@@ -1,5 +1,5 @@
 {
-  "VhdRelease": "Spark4.1-default-2026-11-16.2-rc.1",
+  "VhdRelease": "Spark4.1-default-2026-11-16.3-rc.1",
   "sparkVersion": "spark4.1",
   "operatingSystem": "Azure Linux 3.0",
   "java": "21.0.13.0.2",
